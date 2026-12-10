@@ -11,7 +11,7 @@ __tests__ = (
 {
     "#url"     : "https://rawkuma.net/manga/saikyou-onmyouji-no-isekai-tenseiki-geboku-no-youkaidomo-ni-kurabete-monster-ga-yowaisugirundaga/chapter-3.28214/",
     "#class"   : rawkuma.RawkumaChapterExtractor,
-    "#pattern" : r"https://rcdn\.kyut\.dev/s/saikyou\-onmyouji\-no\-isekai\-tenseiki\-geboku\-no\-youkaidomo\-ni\-kurabete\-monster\-ga\-yowaisugirundaga/chapter\-3/\d+\.png",
+    "#pattern" : r"https://cdn\.rawkuma\.com/images/s/saikyou\-inyoushi\-no\-isekai\-tenseiki\-manga\-raw/3/\d+\.png",
     "#count"   : 28,
 
     "chapter"      : 3,
@@ -31,7 +31,7 @@ __tests__ = (
 {
     "#url"     : "https://rawkuma.net/manga/makutsu-no-ou-yomei-ikkagetsu-no-doutei-mahou-shoujo-harem-o-kizuite-ou-e-kunrinsu/chapter-3.4.205398/",
     "#class"   : rawkuma.RawkumaChapterExtractor,
-    "#pattern" : r"https://rcdn\.kyut\.dev/m/makutsu\-no\-ou\-yomei\-ikkagetsu\-no\-doutei\-mahou\-shoujo\-harem\-o\-kizuite\-ou\-e\-kunrinsu/chapter\-3\-4/\d+\.jpg",
+    "#pattern" : r"https://cdn\.rawkuma\.com/m/makutsu\-no\-ou\-yomei\-ikkagetsu\-no\-doutei\-mahou\-shoujo\-harem\-o\-kizuite\-ou\-e\-kunrinsu/chapter\-3\-4/\d+\.jpg",
     "#count"   : 10,
 
     "chapter"      : 3,
@@ -52,9 +52,9 @@ __tests__ = (
     "#url"     : "https://rawkuma.net/manga/makutsu-no-ou-yomei-ikkagetsu-no-doutei-mahou-shoujo-harem-o-kizuite-ou-e-kunrinsu",
     "#class"   : rawkuma.RawkumaMangaExtractor,
     "#pattern" : rawkuma.RawkumaChapterExtractor.pattern,
-    "#count"   : range(32, 50),
+    "#count"   : range(50, 100),
 
-    "chapter"      : range(1, 20),
+    "chapter"      : range(1, 40),
     "chapter-minor": {"", ".1", ".2", ".3", ".4"},
     "chapter_id"   : int,
     "manga"        : "Makutsu no Ou ~Yomei Ikkagetsu no Doutei, Mahou Shoujo Harem o Kizuite Ou e Kunrinsu~",

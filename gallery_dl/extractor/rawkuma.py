@@ -7,7 +7,7 @@
 """Extractors for https://rawkuma.net/"""
 
 from .common import MangaExtractor, ChapterExtractor
-from .. import text
+from .. import text, util
 
 BASE_PATTERN = r"(?:https?://)?rawkuma\.(?:net|com)"
 
@@ -47,8 +47,9 @@ class RawkumaChapterExtractor(RawkumaBase, ChapterExtractor):
         }
 
     def images(self, page):
-        return [(url, None) for url in text.extract_iter(
-                page, "<img src='", "'")]
+        # reader images may be quoted with ' or "
+        return [(url, None) for url in util.unique_sequence(text.re(
+                r"""<img src=["'](https?://[^"']+)""").findall(page))]
 
 
 class RawkumaMangaExtractor(RawkumaBase, MangaExtractor):
